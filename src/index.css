@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Hanuman", ui-sans-serif, system-ui, sans-serif;
+  --animate-scan: scan 2s ease-in-out infinite;
+  --color-primary: var(--app-primary, #0891b2);
+  --color-secondary: var(--app-secondary, #2563eb);
+  
+  @keyframes scan {
+    0% { top: 0; opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { top: 100%; opacity: 0; }
+  }
+}
+
+body {
+  @apply min-h-screen text-slate-300;
+  background-color: #030303;
+}
+
+.flat-panel {
+  @apply bg-[#0c0c0c] border border-neutral-800/80 rounded-2xl shadow-xl shadow-black/40;
+}
+
+.flat-input {
+  @apply bg-[#141414] border border-neutral-800 rounded-xl px-4 py-2 focus:outline-none focus:border-neutral-500 focus:bg-[#1a1a1a] placeholder:text-neutral-500 font-medium text-slate-200 transition-all;
+}
+
+.flat-button {
+  @apply bg-[#141414] hover:bg-[#1f1f1f] text-slate-300 border border-neutral-800 rounded-xl px-4 py-2 font-semibold transition-all active:scale-[0.98] shadow-sm hover:border-neutral-700 flex items-center justify-center gap-2;
+}
+
+.flat-button-primary {
+  @apply bg-primary hover:opacity-90 active:scale-[0.98] text-black rounded-xl px-4 py-2 font-bold transition-all flex items-center justify-center gap-2;
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #333 transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+
